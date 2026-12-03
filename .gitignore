@@ -1,0 +1,17 @@
+# 密钥类文件绝对不能进仓库
+mnemonic_test.txt
+*mnemonic*.txt
+*seed*.txt
+*privkey*.txt
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统杂物
+Thumbs.db
+.DS_Store
